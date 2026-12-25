@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Book</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 80px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      max-width: 720px;
+      margin: 0 auto 10px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    .wake-btn {
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .wake-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .controls {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    input[type="search"] {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .tag-bar {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 6px;
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tag-btn {
+      white-space: nowrap;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .tag-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .toc-card, .recipe-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+    .toc-list a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--accent);
+      background: var(--accent-soft);
+      font-weight: 500;
+    }
+    .toc-list span {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .recipe-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .recipe-title {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+    }
+    .meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .recipe-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .pill {
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #f3f4f6;
+      color: var(--muted);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding: 8px;
+      background: #f9fafb;
+      border-radius: 8px;
+    }
+    .btn-group {
+      display: flex;
+      gap: 4px;
+    }
+    .tool-btn {
+      padding: 6px 10px;
+      font-size: 0.85rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .tool-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    h3 {
+      margin: 14px 0 6px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .ing-group-title {
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin: 10px 0 4px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .ing-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .ing-list li {
+      padding: 6px 0;
+      border-bottom: 1px dashed #f3f4f6;
+    }
+    .ing-list label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .ing-list input:checked + span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+    ol.instructions {
+      padding-left: 20px;
+      margin: 6px 0;
+    }
+    ol.instructions li {
+      margin-bottom: 6px;
+    }
+    .notes {
+      margin-top: 12px;
+      padding: 10px;
+      background: #fefce8;
+      border-left: 3px solid #eab308;
+      font-size: 0.9rem;
+      border-radius: 4px;
+    }
+    .top-btn {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+      cursor: pointer;
+      z-index: 30;
+    }
+    @media print {
+      header, .top-btn, .toolbar, .toc-card { display: none !important; }
+      body { background: #fff; padding: 0; }
+      .recipe-card { border: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>Recipe Book</h1>
+      <button id="wakeBtn" class="wake-btn" type="button">Screen Awake: Off</button>
+    </div>
+    <div class="controls">
+      <input type="search" id="searchInput" placeholder="Search recipes or ingredients..." />
+      <div id="tagBar" class="tag-bar"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="toc" class="toc-card">
+      <h2 style="margin:0; font-size:1.05rem;">Table of Contents</h2>
+      <ul id="tocList" class="toc-list"></ul>
+    </section>
+    <section id="recipesContainer"></section>
+  </main>
+
+  <button class="top-btn" type="button" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑ TOC</button>
+
+  <script>
+    let allRecipes = [];
+    let activeTag = "All";
+    let wakeLock = null;
+    const recipeState = {};
+
+    const FRACTIONS = [
+      [0.25, "¼"], [0.33, "⅓"], [0.5, "½"],
+      [0.67, "⅔"], [0.75, "¾"], [0.125, "⅛"],
+      [0.375, "⅜"], [0.625, "⅝"], [0.875, "⅞"]
+    ];
+
+    function formatQty(num) {
+      if (num === null || isNaN(num)) return "";
+      const whole = Math.floor(num);
+      const frac = num - whole;
+      if (frac < 0.05) return String(whole);
+      if (frac > 0.95) return String(whole + 1);
+      for (const [val, sym] of FRACTIONS) {
+        if (Math.abs(frac - val) < 0.06) {
+          return whole > 0 ? `${whole} ${sym}` : sym;
+        }
+      }
+      return Number(num.toFixed(2)).toString();
+    }
+
+    function slugify(str) {
+      return str.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+    }
+
+    function formatIngredient(item, mult, mode) {
+      if (mode === "mass" && item.mass_g !== null && item.mass_g !== undefined) {
+        const g = Math.round(item.mass_g * mult);
+        return `${g} g ${item.item}`;
+      }
+      if (item.qty === null || item.qty === undefined) {
+        return item.item;
+      }
+      const scaled = formatQty(item.qty * mult);
+      const unit = item.unit ? ` ${item.unit}` : "";
+      return `${scaled}${unit} ${item.item}`;
+    }
+
+    function renderTags() {
+      const tagSet = new Set(["All"]);
+      allRecipes.forEach(r => (r.tags || []).forEach(t => tagSet.add(t)));
+      const tagBar = document.getElementById("tagBar");
+      tagBar.innerHTML = "";
+      [...tagSet].forEach(tag => {
+        const btn = document.createElement("button");
+        btn.className = "tag-btn" + (activeTag === tag ? " active" : "");
+        btn.textContent = tag;
+        btn.onclick = () => {
+          activeTag = tag;
+          renderTags();
+          render();
+        };
+        tagBar.appendChild(btn);
+      });
+    }
+
+    function render() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const filtered = allRecipes.filter(r => {
+        const matchesTag = activeTag === "All" || (r.tags || []).includes(activeTag);
+        if (!matchesTag) return false;
+        if (!query) return true;
+        const inTitle = r.title.toLowerCase().includes(query);
+        const inTags = (r.tags || []).some(t => t.toLowerCase().includes(query));
+        const inIngs = (r.ingredients || []).some(g =>
+          g.items.some(i => i.item.toLowerCase().includes(query))
+        );
+        return inTitle || inTags || inIngs;
+      });
+
+      const tocList = document.getElementById("tocList");
+      const container = document.getElementById("recipesContainer");
+      tocList.innerHTML = "";
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<p style="color:#6b7280; text-align:center;">No matching recipes found.</p>`;
+        return;
+      }
+
+      filtered.forEach(r => {
+        const id = slugify(r.title);
+        if (!recipeState[id]) recipeState[id] = { mult: 1, mode: "volume" };
+        const st = recipeState[id];
+
+        const li = document.createElement("li");
+        const tagsPreview = (r.tags || []).join(", ");
+        li.innerHTML = `<a href="#${id}">${r.title}<span>${tagsPreview}</span></a>`;
+        tocList.appendChild(li);
+
+        const card = document.createElement("article");
+        card.className = "recipe-card";
+        card.id = id;
+
+        const metaParts = [];
+        if (r.time) metaParts.push(`<strong>Time/Temp:</strong> ${r.time}`);
+        if (r.yield) metaParts.push(`<strong>Yield:</strong> ${r.yield}`);
+        if (r.source) metaParts.push(`<strong>Source:</strong> ${r.source}`);
+
+        const multButtons = [0.5, 1, 2, 3].map(m => {
+          const label = m === 0.5 ? "½×" : `${m}×`;
+          return `<button class="tool-btn ${st.mult === m ? "active" : ""}" data-id="${id}" data-mult="${m}">${label}</button>`;
+        }).join("");
+
+        const modeButtons = `
+          <button class="tool-btn ${st.mode === "volume" ? "active" : ""}" data-id="${id}" data-mode="volume">Vol</button>
+          <button class="tool-btn ${st.mode === "mass" ? "active" : ""}" data-id="${id}" data-mode="mass">Mass (g)</button>
+        `;
+
+        const ingsHtml = (r.ingredients || []).map(g => {
+          const heading = g.group ? `<div class="ing-group-title">${g.group}</div>` : "";
+          const itemsHtml = g.items.map(item => `
+            <li>
+              <label>
+                <input type="checkbox" />
+                <span>${formatIngredient(item, st.mult, st.mode)}</span>
+              </label>
+            </li>
+          `).join("");
+          return `${heading}<ul class="ing-list">${itemsHtml}</ul>`;
+        }).join("");
+
+        const instHtml = (r.instructions && r.instructions.length)
+          ? `<h3>Instructions</h3><ol class="instructions">${r.instructions.map(step => `<li>${step}</li>`).join("")}</ol>`
+          : "";
+
+        const notesHtml = (r.notes && r.notes.length)
+          ? `<div class="notes"><strong>Notes:</strong> ${r.notes.join(" ")}</div>`
+          : "";
+
+        card.innerHTML = `
+          <div class="recipe-header">
+            <h2 class="recipe-title">${r.title}</h2>
+            ${metaParts.length ? `<div class="meta">${metaParts.join(" · ")}</div>` : ""}
+            <div class="recipe-tags">${(r.tags || []).map(t => `<span class="pill">${t}</span>`).join("")}</div>
+          </div>
+          <div class="toolbar">
+            <div class="btn-group">${multButtons}</div>
+            <div class="btn-group">${modeButtons}</div>
+          </div>
+          <h3>Ingredients</h3>
+          ${ingsHtml}
+          ${instHtml}
+          ${notesHtml}
+        `;
+        container.appendChild(card);
+      });
+
+      container.querySelectorAll("[data-mult]").forEach(btn => {
+        btn.onclick = () => {
+          recipeState[btn.dataset.id].mult = parseFloat(btn.dataset.mult);
+          render();
+        };
+      });
+      container.querySelectorAll("[data-mode]").forEach(btn => {
+        btn.onclick = () => {
+          recipeState[btn.dataset.id].mode = btn.dataset.mode;
+          render();
+        };
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", render);
+
+    const wakeBtn = document.getElementById("wakeBtn");
+    wakeBtn.addEventListener("click", async () => {
+      if (!("wakeLock" in navigator)) {
+        wakeBtn.textContent = "Wake Lock Unsupported";
+        return;
+      }
+      if (wakeLock) {
+        await wakeLock.release();
+        wakeLock = null;
+        wakeBtn.classList.remove("active");
+        wakeBtn.textContent = "Screen Awake: Off";
+      } else {
+        try {
+          wakeLock = await navigator.wakeLock.request("screen");
+          wakeBtn.classList.add("active");
+          wakeBtn.textContent = "Screen Awake: On";
+          wakeLock.addEventListener("release", () => {
+            wakeLock = null;
+            wakeBtn.classList.remove("active");
+            wakeBtn.textContent = "Screen Awake: Off";
+          });
+        } catch (err) {
+          console.error(err);
+        }
+      }
+    });
+
+    fetch("recipes.json")
+      .then(res => res.json())
+      .then(data => {
+        allRecipes = data;
+        renderTags();
+        render();
+      })
+      .catch(() => {
+        document.getElementById("recipesContainer").innerHTML =
+          `<p style="color:#dc2626;">Could not load <code>recipes.json</code>. Make sure both files are in the same folder and served over HTTP (e.g., GitHub Pages).</p>`;
+      });
+  </script>
+</body>
+</html>
