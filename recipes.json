@@ -1,0 +1,236 @@
+[
+  {
+    "title": "Banana Bread",
+    "tags": ["baking", "breakfast"],
+    "time": "350°F — 50 min loaf, 20 min mini muffin",
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Dry",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 180, "item": "flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking powder" }
+        ]
+      },
+      {
+        "group": "Wet",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 3.5, "unit": "", "mass_g": null, "item": "bananas, mashed (3–4)" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 57, "item": "butter" },
+          { "qty": 3, "unit": "cup", "mass_g": 600, "item": "white sugar" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cream sugar and butter.",
+      "Combine with wet ingredients.",
+      "Add dry ingredients."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Wendy's Chili",
+    "tags": ["dinner", "stew"],
+    "time": "20 min canned beans, 30 min soaked beans, 40 min dry beans",
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "beef" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 40, "item": "diced onion" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 30, "item": "celery" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "beans" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "mushrooms" },
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "tomatoes" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "cumin" },
+          { "qty": 2, "unit": "tbsp", "mass_g": null, "item": "chili powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "black pepper" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sauté meat and onion first.",
+      "Blend tomatoes.",
+      "Thicken with cornstarch slurry if needed."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Chickpea Croquettes",
+    "tags": ["vegetarian"],
+    "time": "",
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "yams, mashed" },
+          { "qty": 1, "unit": "can", "mass_g": 425, "item": "chickpeas (15 oz)" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "chickpea brine" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "green onions" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 95, "item": "cornmeal" },
+          { "qty": 1, "unit": "clove", "mass_g": null, "item": "garlic" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "lemon zest" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "paprika" },
+          { "qty": 1, "unit": "pinch", "mass_g": null, "item": "cayenne" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper to taste" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mash together.",
+      "Coat in breadcrumbs.",
+      "Fry."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Fresh Pasta (Jamie Oliver)",
+    "tags": ["pasta"],
+    "time": "",
+    "yield": "",
+    "source": "Jamie Oliver",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Fresh Pasta (Elaine)",
+    "tags": ["pasta"],
+    "time": "",
+    "yield": "",
+    "source": "Elaine",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": 10, "item": "water" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "oil" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Steamed Eggs",
+    "tags": ["quick"],
+    "time": "Steam 3 min on high, rest 13 min",
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "Equal part water" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "Salt as needed" }
+        ]
+      },
+      {
+        "group": "Add-ons",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "ham" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "marinated pork" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sieve egg mixture.",
+      "Cover with foil and steam 3 minutes on high, then leave for 13 minutes."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sticky Rice",
+    "tags": ["dinner", "instant-pot"],
+    "time": "",
+    "yield": "",
+    "source": "Daddy Lau",
+    "ingredients": [
+      {
+        "group": "Rice",
+        "items": [
+          { "qty": 2.5, "unit": "cup", "mass_g": 460, "item": "sticky rice" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 95, "item": "jasmine rice" },
+          { "qty": 2.75, "unit": "cup", "mass_g": 650, "item": "boiling water" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "dark soy sauce" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Filling",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "lap cheong" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "Chinese mushroom" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "green peas" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "spring onion" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Wash and drain rice.",
+      "Add rice, water, soy sauce, and salt to Instant Pot; press Rice button.",
+      "Pan fry fillings.",
+      "Combine and add oyster sauce."
+    ],
+    "notes": []
+  },
+  {
+    "title": "IP Chocolate Cheesecake",
+    "tags": ["baking", "dessert", "instant-pot"],
+    "time": "35 min high pressure, 15 min natural release",
+    "yield": "",
+    "source": "Daddy Lau",
+    "ingredients": [
+      {
+        "group": "Chocolate Crust",
+        "items": [
+          { "qty": 20, "unit": "", "mass_g": null, "item": "Oreos" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "sugar" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 42, "item": "butter, melted" }
+        ]
+      },
+      {
+        "group": "Filling",
+        "items": [
+          { "qty": 2, "unit": "pkg", "mass_g": 454, "item": "cream cheese (8 oz each)" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "sugar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 1, "unit": "cup", "mass_g": 170, "item": "chocolate chips" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "heavy cream" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "coffee powder" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 6, "item": "cocoa" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs, room temperature" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix cream cheese, sugar, and vanilla.",
+      "Microwave chocolate chips and cream for 25 seconds, add to cream cheese mixture, stir, and cool.",
+      "Add cocoa and coffee.",
+      "Mix in eggs gently."
+    ],
+    "notes": [
+      "Sub cottage cheese for cream cheese, truffles for chocolate chips, or milk for heavy cream."
+    ]
+  }
+]
