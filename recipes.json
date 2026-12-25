@@ -232,5 +232,117 @@
     "notes": [
       "Sub cottage cheese for cream cheese, truffles for chocolate chips, or milk for heavy cream."
     ]
+  },
+  {
+    "title": "Chocolate Gingerbread Cookies",
+    "tags": ["dessert", "baking"],
+    "time": "350°F for 10 min",
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "A (Dry)",
+        "items": [
+          { "qty": 1.67, "unit": "cup", "mass_g": 200, "item": "flour" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 56, "item": "cocoa" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 1.25, "unit": "tsp", "mass_g": null, "item": "cloves" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "nutmeg" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "ginger" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "B (Wet)",
+        "items": [
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "brown sugar" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 55, "item": "olive oil or canola oil" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 113, "item": "molasses" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" }
+        ]
+      },
+      {
+        "group": "Mix-ins / Coating",
+        "items": [
+          { "qty": 0.75, "unit": "cup", "mass_g": 135, "item": "chopped crystallized ginger" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 128, "item": "chocolate chips" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "sugar to roll" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine A.",
+      "Combine B.",
+      "Combine A and B.",
+      "Fold in crystallized ginger and chocolate chips."
+    ],
+    "notes": [
+      "Watch oil; dough can be a little crumbly."
+    ]
+  },
+  {
+    "title": "Scones",
+    "tags": ["breakfast", "baking"],
+    "time": "400°F for 18–20 min",
+    "yield": "",
+    "source": "Kitchen Magpie",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "sour cream (or yogurt)" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 4, "unit": "cup", "mass_g": 480, "item": "flour" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "sugar" },
+          { "qty": 1, "unit": "cup", "mass_g": 227, "item": "butter or margarine" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Fillings (Options)",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 150, "item": "raisins or craisins, plus zest and juice of 1 orange" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 170, "item": "cheese (1–2 cups)" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine sour cream/yogurt and baking soda.",
+      "Mix dry ingredients.",
+      "Grate or cut butter into dry ingredients.",
+      "Combine everything; do not overmix."
+    ],
+    "notes": [
+      "Reduce sugar by half for savory; replace with more cheese."
+    ]
+  },
+  {
+    "title": "Sushi Bake",
+    "tags": ["dinner"],
+    "time": "400°F for 15–20 min",
+    "yield": "",
+    "source": "Bon Appétit",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 400, "item": "raw sushi rice" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sesame oil" },
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "crab meat" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": null, "item": "sriracha (1–2 tbsp)" },
+          { "qty": 3.5, "unit": "", "mass_g": null, "item": "scallions (3–4)" },
+          { "qty": 3, "unit": "tbsp", "mass_g": null, "item": "masago/tobiko" },
+          { "qty": 1, "unit": "cup", "mass_g": 225, "item": "mayo" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cook sushi rice with sesame oil.",
+      "Assemble and bake. From bottom to top: rice, furikake, crab mix, furikake, mayo/sriracha, masago."
+    ],
+    "notes": []
   }
 ]
