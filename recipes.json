@@ -2,7 +2,6 @@
   {
     "title": "Banana Bread",
     "tags": ["baking", "breakfast"],
-    "time": "350°F — 50 min loaf, 20 min mini muffin",
     "yield": "",
     "source": "",
     "ingredients": [
@@ -28,14 +27,14 @@
     "instructions": [
       "Cream sugar and butter.",
       "Combine with wet ingredients.",
-      "Add dry ingredients."
+      "Add dry ingredients.",
+      "Bake at 350°F for 50 min (loaf) or 20 min (mini muffin)."
     ],
     "notes": []
   },
   {
     "title": "Wendy's Chili",
     "tags": ["dinner", "stew"],
-    "time": "20 min canned beans, 30 min soaked beans, 40 min dry beans",
     "yield": "",
     "source": "",
     "ingredients": [
@@ -58,14 +57,14 @@
     "instructions": [
       "Sauté meat and onion first.",
       "Blend tomatoes.",
-      "Thicken with cornstarch slurry if needed."
+      "Thicken with cornstarch slurry if needed.",
+      "Cook for 20 min (canned beans), 30 min (soaked beans), or 40 min (dry beans)."
     ],
     "notes": []
   },
   {
     "title": "Chickpea Croquettes",
     "tags": ["vegetarian"],
-    "time": "",
     "yield": "",
     "source": "",
     "ingredients": [
@@ -95,7 +94,6 @@
   {
     "title": "Fresh Pasta (Jamie Oliver)",
     "tags": ["pasta"],
-    "time": "",
     "yield": "",
     "source": "Jamie Oliver",
     "ingredients": [
@@ -113,7 +111,6 @@
   {
     "title": "Fresh Pasta (Elaine)",
     "tags": ["pasta"],
-    "time": "",
     "yield": "",
     "source": "Elaine",
     "ingredients": [
@@ -133,7 +130,6 @@
   {
     "title": "Steamed Eggs",
     "tags": ["quick"],
-    "time": "Steam 3 min on high, rest 13 min",
     "yield": "",
     "source": "",
     "ingredients": [
@@ -155,14 +151,14 @@
     ],
     "instructions": [
       "Sieve egg mixture.",
-      "Cover with foil and steam 3 minutes on high, then leave for 13 minutes."
+      "Cover with foil.",
+      "Steam 3 minutes on high, then leave for 13 min."
     ],
     "notes": []
   },
   {
     "title": "Sticky Rice",
     "tags": ["dinner", "instant-pot"],
-    "time": "",
     "yield": "",
     "source": "Daddy Lau",
     "ingredients": [
@@ -197,7 +193,6 @@
   {
     "title": "IP Chocolate Cheesecake",
     "tags": ["baking", "dessert", "instant-pot"],
-    "time": "35 min high pressure, 15 min natural release",
     "yield": "",
     "source": "Daddy Lau",
     "ingredients": [
@@ -227,7 +222,8 @@
       "Mix cream cheese, sugar, and vanilla.",
       "Microwave chocolate chips and cream for 25 seconds, add to cream cheese mixture, stir, and cool.",
       "Add cocoa and coffee.",
-      "Mix in eggs gently."
+      "Mix in eggs gently.",
+      "Cook on high pressure for 35 min, followed by a 15 min natural release."
     ],
     "notes": [
       "Sub cottage cheese for cream cheese, truffles for chocolate chips, or milk for heavy cream."
@@ -236,7 +232,6 @@
   {
     "title": "Chocolate Gingerbread Cookies",
     "tags": ["dessert", "baking"],
-    "time": "350°F for 10 min",
     "yield": "",
     "source": "",
     "ingredients": [
@@ -275,7 +270,8 @@
       "Combine A.",
       "Combine B.",
       "Combine A and B.",
-      "Fold in crystallized ginger and chocolate chips."
+      "Fold in crystallized ginger and chocolate chips.",
+      "Bake at 350°F for 10 min."
     ],
     "notes": [
       "Watch oil; dough can be a little crumbly."
@@ -284,7 +280,6 @@
   {
     "title": "Scones",
     "tags": ["breakfast", "baking"],
-    "time": "400°F for 18–20 min",
     "yield": "",
     "source": "Kitchen Magpie",
     "ingredients": [
@@ -313,7 +308,8 @@
       "Combine sour cream/yogurt and baking soda.",
       "Mix dry ingredients.",
       "Grate or cut butter into dry ingredients.",
-      "Combine everything; do not overmix."
+      "Combine everything; do not overmix.",
+      "Bake at 400°F for 18–20 min."
     ],
     "notes": [
       "Reduce sugar by half for savory; replace with more cheese."
@@ -322,7 +318,6 @@
   {
     "title": "Sushi Bake",
     "tags": ["dinner"],
-    "time": "400°F for 15–20 min",
     "yield": "",
     "source": "Bon Appétit",
     "ingredients": [
@@ -341,7 +336,303 @@
     ],
     "instructions": [
       "Cook sushi rice with sesame oil.",
-      "Assemble and bake. From bottom to top: rice, furikake, crab mix, furikake, mayo/sriracha, masago."
+      "Assemble from bottom to top: rice, furikake, crab mix, furikake, mayo/sriracha, masago.",
+      "Bake at 400°F for 15–20 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Pain Au Levain",
+    "tags": ["baking"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Starter",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "starter" },
+          { "qty": 1.125, "unit": "cup", "mass_g": 135, "item": "flour (1 cup + 2 tbsp)" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 80, "item": "whole wheat flour" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 158, "item": "water" }
+        ]
+      },
+      {
+        "group": "Dough",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "starter (above)" },
+          { "qty": 1.375, "unit": "cup", "mass_g": 325, "item": "water (1 cup + 6 tbsp)" },
+          { "qty": 2.25, "unit": "tsp", "mass_g": null, "item": "yeast (optional)" },
+          { "qty": 3.5, "unit": "cup", "mass_g": 420, "item": "flour" },
+          { "qty": 2.375, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix starter ingredients.",
+      "Knead 2 min, then knead 30 seconds.",
+      "Proof 6–8 hours.",
+      "Refrigerate up to 3 days.",
+      "Cut up starter in water, add yeast, mix 1 min.",
+      "Add flour and salt.",
+      "Mix 3 min, rest 5 min, mix 3 min, rest, form balls, rest 10 min.",
+      "Stretch and fold, rest 10 min (3×).",
+      "Form into ball (if no yeast, rest 2 hours).",
+      "Refrigerate.",
+      "If no yeast, leave 4 hours, take out, shape, and proof 2 hr.",
+      "If yeast, 2 hours then shape and proof 2 hours 10 min.",
+      "Bake as high as possible in a Dutch oven or spray with water."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Challah",
+    "tags": ["baking", "breakfast", "bread"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.75, "unit": "cup", "mass_g": 414, "item": "water" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": null, "item": "yeast" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 170, "item": "honey" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "butter" },
+          { "qty": 7, "unit": "cup", "mass_g": 840, "item": "flour" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine ingredients.",
+      "Brush with egg wash (1 egg, 1 tbsp water).",
+      "Rise 2 hours, shape, rise 40 min.",
+      "Bake at 350°F for 25 min for a 1 lb loaf."
+    ],
+    "notes": [
+      "Alternatively store in fridge up to 5 days, shape, and rise 1 hour 20 min."
+    ]
+  },
+  {
+    "title": "Spinach Dip",
+    "tags": ["appy"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "pkg", "mass_g": null, "item": "vegetable soup mix" },
+          { "qty": 2, "unit": "cup", "mass_g": 480, "item": "sour cream" },
+          { "qty": 1, "unit": "cup", "mass_g": 225, "item": "mayo" },
+          { "qty": 1, "unit": "pkg", "mass_g": null, "item": "spinach" },
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "water chestnuts" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "green onions" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Gougères",
+    "tags": ["baking"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "butter" },
+          { "qty": 1, "unit": "cup", "mass_g": 237, "item": "water" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "eggs" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Boil butter and water in pot to a lively boil.",
+      "Add flour and salt; turn to medium-low.",
+      "Stir until a pasty ball forms.",
+      "A crust will form on the pan; keep stirring until playdough consistency.",
+      "Transfer to stand mixer and beat on low with paddle.",
+      "Add eggs 1 at a time.",
+      "Add flavour mix-ins.",
+      "Bake at 375°F for 10–15 min, rotate, then 10–15 min until golden brown."
+    ],
+    "notes": [
+      "Flavour 1: 1½ cup cheddar, ½ cup Parmesan, ¼ tsp mustard, ⅛ tsp cayenne. Flavour 2: 1½ cup provolone, ½ cup finely diced ham, 6 sage leaves, ½ tsp pepper. Flavour 3: 1½ cup Gruyère, pepper, 1 tbsp fresh thyme, grated nutmeg."
+    ]
+  },
+  {
+    "title": "Whipped Shortbread",
+    "tags": ["baking", "dessert", "cookies"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 227, "item": "butter (room temp)" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 96, "item": "cornstarch" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "icing sugar" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Beat everything except flour in a mixer.",
+      "Add flour and just mix.",
+      "Roll into balls and press with a fork.",
+      "Bake at 300°F or 325°F for 12–14 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Gingerbread Cookies",
+    "tags": ["baking", "cookies", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Cookie",
+        "items": [
+          { "qty": 3, "unit": "cup", "mass_g": 360, "item": "flour" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 150, "item": "dark brown sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "ground cinnamon" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "ground ginger" },
+          { "qty": 0.75, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "ground cloves" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 12, "unit": "tbsp", "mass_g": 170, "item": "unsalted butter, melted and cooled" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 255, "item": "molasses" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "milk" }
+        ]
+      },
+      {
+        "group": "Icing",
+        "items": [
+          { "qty": 2, "unit": "", "mass_g": null, "item": "large egg whites" },
+          { "qty": 2.75, "unit": "cup", "mass_g": 330, "item": "icing sugar" }
+        ]
+      },
+      {
+        "group": "Brown Sugar (DIY)",
+        "items": [
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "sugar" },
+          { "qty": 3, "unit": "oz", "mass_g": 85, "item": "molasses" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix dry ingredients.",
+      "Mix butter, molasses, and milk; process 20 sec.",
+      "Knead until ball forms, form into disks, wrap in plastic wrap, and refrigerate 1–24 hours.",
+      "Roll between parchment to 1/4 inch thickness.",
+      "Cool and transfer to wire rack.",
+      "Combine icing ingredients in stand mixer with whisk; beat on medium-low speed until glossy soft peaks form.",
+      "Bake at 350°F for 9–11 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Spaghetti Bolognese",
+    "tags": ["dinner", "pasta", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 300, "unit": "g", "mass_g": 300, "item": "spaghetti" },
+          { "qty": 0.5, "unit": "lb", "mass_g": 227, "item": "beef" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "onion" },
+          { "qty": 3, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 1, "unit": "stalk", "mass_g": null, "item": "celery" },
+          { "qty": 8, "unit": "", "mass_g": null, "item": "white mushrooms" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "wine" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "oregano" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "basil" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "beef broth" },
+          { "qty": 1, "unit": "can", "mass_g": 56, "item": "tomato paste (56 mL)" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "soy sauce" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": null, "item": "Worcestershire sauce" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": null, "item": "fish sauce" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sauté beef, onion, and garlic.",
+      "Add everything except pasta to Instant Pot and cook on high pressure for 12 min, followed by natural release."
+    ],
+    "notes": [
+      "If cooking the pasta with the sauce in the Instant Pot, add 2 cups water and cook 12 min high pressure."
+    ]
+  },
+  {
+    "title": "Sourdough Starter Pancakes",
+    "tags": ["breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Sponge",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "starter discard" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "buttermilk" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "brown sugar" }
+        ]
+      },
+      {
+        "group": "Morning",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "large egg" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "melted butter" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine sponge ingredients and refrigerate overnight.",
+      "Next morning, combine morning ingredients and add to sponge."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Miso Eggplant",
+    "tags": ["dinner", "vegetarian"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "eggplant" }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          { "qty": 0.25, "unit": "cup", "mass_g": 68, "item": "miso paste" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "mirin" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "sake" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "sesame seeds" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cut and score eggplant.",
+      "Roast eggplant.",
+      "Mix sauce ingredients and paint onto eggplant.",
+      "Broil, then sprinkle sesame seeds on top."
     ],
     "notes": []
   }
