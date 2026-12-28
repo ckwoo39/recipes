@@ -1177,5 +1177,2252 @@
           { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
           { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "pepper" },
           { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "white wine" },
-          { "qty": 2, "unit": "", "mass_g": null, "item
+          { "qty": 2, "unit": "", "mass_g": null, "item": "potatoes" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "carrots" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "celery" },
+          { "qty": 2, "unit": "cup", "mass_g": 475, "item": "clam juice/water" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "bay leaf" },
+          { "qty": 1, "unit": "sprig", "mass_g": null, "item": "thyme" },
+          { "qty": 1, "unit": "pinch", "mass_g": null, "item": "cayenne" }
+        ]
+      },
+      {
+        "group": "Roux",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "milk" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "cream" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "butter or bacon fat" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 8, "item": "flour" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sauté bacon and onion; deglaze with wine.",
+      "Add Pot items to Instant Pot; cook on high pressure 5 min, quick release.",
+      "Make roux, combine all, and simmer."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Yee Mein",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "yee mein noodles" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "shiitake mushrooms" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "assorted veg/meat" }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "sugar" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "dark soy sauce" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "regular soy sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 36, "item": "oyster sauce" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "sesame oil" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "white pepper" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Boil noodles for 2–3 min and drain.",
+      "Stir fry mushrooms and veg/meat.",
+      "Dissolve sugar and salt in a little hot water; add remaining sauce ingredients.",
+      "Combine all."
+    ],
+    "notes": []
+  },
+  {
+    "title": "No Knead Sourdough",
+    "tags": ["baking", "bread"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 3.5, "unit": "cup", "mass_g": 420, "item": "flour" },
+          { "qty": 1.75, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 355, "item": "water" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "starter" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix flour and salt.",
+      "Mix water and starter.",
+      "Combine all and rest at room temp 12–18 hours.",
+      "Shape and proof 2–3 hours; dust bottom with cornstarch.",
+      "Place in cold Dutch oven in cold oven; bake at 425°F for 30 min from start of oven.",
+      "Remove lid and bake 20–30 additional min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Lemongrass Marinade",
+    "tags": ["dinner", "instant-pot"],
+    "yield": "",
+    "source": "NomNom Paleo",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.25, "unit": "cup", "mass_g": 40, "item": "shallot/onion, minced" },
+          { "qty": 1, "unit": "stalk", "mass_g": null, "item": "lemongrass, microplaned" },
+          { "qty": 3, "unit": "cloves", "mass_g": null, "item": "garlic, minced" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "ground ginger" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "black pepper" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "lime, zest of" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "olive oil" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "fish sauce" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "honey or sugar" },
+          { "qty": 8, "unit": "", "mass_g": null, "item": "chicken thighs" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cook in Instant Pot on high pressure for 7 min.",
+      "Broil in oven to finish."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Giant Cookie",
+    "tags": ["baking", "cookies"],
+    "yield": "",
+    "source": "Serious Eats",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 227, "item": "butter, soft" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "sugar" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "brown sugar" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 30, "item": "malted milk" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "nutmeg" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 2.75, "unit": "cup", "mass_g": 330, "item": "flour" },
+          { "qty": 2, "unit": "cup", "mass_g": null, "item": "add-ins" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine all except egg, flour, and add-ins; beat in mixer until light and fluffy (5 min).",
+      "Add egg; beat only enough to incorporate.",
+      "Mix in flour, then fold in add-ins.",
+      "Bake in buttered cast iron at 400°F for 35 min. Rest 45 min."
+    ],
+    "notes": [
+      "Really thick."
+    ]
+  },
+  {
+    "title": "Momo Lemon Bars",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "Momo",
+    "ingredients": [
+      {
+        "group": "Crust",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "butter or margarine" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "sugar" },
+          { "qty": 1, "unit": "pinch", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Custard",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "sugar" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 15, "item": "flour" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "lemons, juice and zest" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs, beaten" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Bake crust at 300°F for 30–35 min.",
+      "Pour custard over the crust.",
+      "Bake at 325°F for 35–45 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Lime Curd",
+    "tags": ["dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "fresh lemon or lime juice" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "zest" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "sugar" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 6, "unit": "tbsp", "mass_g": 85, "item": "butter, cubed" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine ingredients.",
+      "Cook over moderately low heat, whisking until thickened (about 6 min).",
+      "Transfer to covered bowl and chill."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Mediterranean Quinoa Salad",
+    "tags": ["salad"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": 0.67, "unit": "cup", "mass_g": 115, "item": "quinoa" },
+          { "qty": 1.33, "unit": "cup", "mass_g": 315, "item": "broth or water" }
+        ]
+      },
+      {
+        "group": "Dressing",
+        "items": [
+          { "qty": 3, "unit": "tbsp", "mass_g": 42, "item": "olive oil" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "red wine vinegar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "lemon juice" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "garlic" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "oregano" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" }
+        ]
+      },
+      {
+        "group": "Add-ons",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "tomato, olive, green onion, cilantro, basil, cucumber, corn, feta" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Carrot Cake",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Dry",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "all-purpose flour" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "whole wheat flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Wet",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 110, "item": "vegetable oil" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "brown sugar" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "eggs" }
+        ]
+      },
+      {
+        "group": "Stir in",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 220, "item": "carrots, grated" },
+          { "qty": 8, "unit": "oz", "mass_g": 227, "item": "pineapple, chopped and drained" },
+          { "qty": 1, "unit": "cup", "mass_g": 150, "item": "raisins, pre-soaked" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sift together dry ingredients.",
+      "Beat together wet ingredients.",
+      "Combine dry and wet, then stir in fruit.",
+      "Bake in 9×13 pan at 350°F for 45 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Cookie Pizza",
+    "tags": ["baking", "cookies"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 240, "item": "flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "cornstarch" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 170, "item": "unsalted butter" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 150, "item": "brown sugar" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "granulated sugar" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 3, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 1.25, "unit": "cup", "mass_g": 212, "item": "chocolate chips" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix together flour, cornstarch, baking soda, and salt.",
+      "Cream together butter and sugars.",
+      "Beat egg and vanilla into butter and sugar.",
+      "Stir in dry ingredients and fold in chocolate chips.",
+      "Bake at 350°F for 22–25 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Pumpkin Muffin",
+    "tags": ["baking", "breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.75, "unit": "cup", "mass_g": 210, "item": "flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "nutmeg" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "cloves" },
+          { "qty": 0.75, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 150, "item": "sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "brown sugar" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 110, "item": "oil" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "milk" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 360, "item": "pumpkin puree" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 113, "item": "chocolate chips" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix dry ingredients and spices.",
+      "Mix sugars and eggs together.",
+      "Add oil, milk, and pumpkin puree to egg mixture.",
+      "Mix in dry ingredients and fold in chocolate chips.",
+      "For loaf, bake at 350°F for 60–65 min; for muffins, bake at 350°F for 20 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Lemon Cranberry Muffins",
+    "tags": ["baking", "breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 3, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "cup", "mass_g": 240, "item": "flour" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "milk" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "yogurt" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 73, "item": "oil" },
+          { "qty": 1, "unit": "cup", "mass_g": 100, "item": "cranberries" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "lemon extract (or zest/juice of 1/4 lemon)" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix eggs with milk, oil, and yogurt.",
+      "Add wet to dry.",
+      "Bake at 400°F for 18–20 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Tidy Joe",
+    "tags": ["dinner", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.5, "unit": "lb", "mass_g": 680, "item": "beef" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "onion, diced" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "pepper, diced" },
+          { "qty": 3, "unit": "cloves", "mass_g": null, "item": "garlic, minced" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 180, "item": "ketchup" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 16, "item": "tomato paste" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "light soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "Worcestershire sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "brown sugar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "mustard" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 118, "item": "water" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "olive oil" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sauté and remove beef.",
+      "Cook onion, pepper, and garlic in oil.",
+      "Put all in Instant Pot, ensuring ketchup, tomato paste, and mustard go on top.",
+      "Cook on high pressure 5 min, natural release."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Pao de Queijo",
+    "tags": ["baking"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 73, "item": "olive oil" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 160, "item": "milk" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 180, "item": "tapioca flour" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "cheese (feta or cheddar)" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Bake at 400°F for 15–20 min in mini muffin tray."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Chocolate Chiffon Cake",
+    "tags": ["baking", "cake"],
+    "yield": "",
+    "source": "Christine's Recipes",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 6, "unit": "", "mass_g": null, "item": "egg yolks" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 67, "item": "caster sugar" },
+          { "qty": 90, "unit": "mL", "mass_g": 90, "item": "milk" },
+          { "qty": 70, "unit": "mL", "mass_g": 64, "item": "olive oil" },
+          { "qty": 1, "unit": "cup", "mass_g": 115, "item": "cake flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 24, "item": "cocoa" },
+          { "qty": 7, "unit": "", "mass_g": null, "item": "egg whites" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "cream of tartar" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "caster sugar" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix egg yolks and 1/3 cup caster sugar; stir in milk and olive oil.",
+      "Sift in cake flour, cocoa, and baking powder.",
+      "Beat egg whites until bubbly; add cream of tartar and mix well.",
+      "Add remaining caster sugar to egg whites in 3 batches; beat until stiff peaks.",
+      "Fold egg whites into yolk mixture and pour into ungreased 10\" tube pan.",
+      "Bake at 350°F for 15 min, then at 320°F for 20 min. Invert immediately."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Coffee Cake (Sponge)",
+    "tags": ["cake", "baking"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 4, "unit": "", "mass_g": null, "item": "egg whites" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "cream of tartar" },
+          { "qty": 60, "unit": "g", "mass_g": 60, "item": "caster sugar" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "egg yolks" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 60, "unit": "g", "mass_g": 60, "item": "caster sugar" },
+          { "qty": 50, "unit": "g", "mass_g": 50, "item": "oil" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "coffee" },
+          { "qty": 60, "unit": "g", "mass_g": 60, "item": "milk" },
+          { "qty": 120, "unit": "g", "mass_g": 120, "item": "cake flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "baking soda" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Beat egg whites until bubbly; add cream of tartar and beat gently.",
+      "Add sugar and beat until stiff peaks.",
+      "Combine egg yolks, salt, sugar, and oil; stir in coffee and milk.",
+      "Sift in flour, baking soda, and baking powder; fold in egg whites.",
+      "Bake at 320°F for 25 min in oiled, parchment-lined 8-inch square pan."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Taiwanese Beef Noodle Soup",
+    "tags": ["dinner", "soup", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Parboil",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "beef shank" },
+          { "qty": 5, "unit": "slices", "mass_g": null, "item": "ginger" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "star anise" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "green onions" }
+        ]
+      },
+      {
+        "group": "Stir Fry",
+        "items": [
+          { "qty": 3, "unit": "", "mass_g": null, "item": "green onions" },
+          { "qty": 3, "unit": "slices", "mass_g": null, "item": "ginger" },
+          { "qty": 6, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "star anise" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "onion, sliced" },
+          { "qty": 1, "unit": "piece", "mass_g": null, "item": "rock sugar" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "bean paste" }
+        ]
+      },
+      {
+        "group": "Soup",
+        "items": [
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "white pepper" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 5, "unit": "", "mass_g": null, "item": "bay leaves" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "dark soy sauce" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "rice wine" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "light soy sauce" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "tomatoes" }
+        ]
+      },
+      {
+        "group": "Optional Add-ons",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "mushroom, carrot, daikon" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sear beef shank or parboil.",
+      "Rinse shank and cut into cubes.",
+      "Stir fry the stir fry ingredients.",
+      "Add everything to Instant Pot; cook on high pressure 20 min, natural release."
+    ],
+    "notes": [
+      "Serve with siu choy."
+    ]
+  },
+  {
+    "title": "Yaki Udon",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "oil" },
+          { "qty": 0.5, "unit": "", "mass_g": null, "item": "small shallot or onion" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 75, "item": "sliced meat" },
+          { "qty": 0.5, "unit": "", "mass_g": null, "item": "carrot, shredded" },
+          { "qty": 1, "unit": "brick", "mass_g": null, "item": "udon" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "soy sauce" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "dashi powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sugar" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "black pepper" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "green onion" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "dried bonito flakes" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Creamy Macaroni Salad",
+    "tags": ["salad"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 4, "unit": "cup", "mass_g": 450, "item": "macaroni, uncooked" },
+          { "qty": 1, "unit": "cup", "mass_g": 225, "item": "mayo" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "vinegar" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "sugar" },
+          { "qty": 2.5, "unit": "tbsp", "mass_g": null, "item": "mustard" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "pepper" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "onion, chopped" },
+          { "qty": 2, "unit": "stalks", "mass_g": null, "item": "celery" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "bell pepper" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 30, "item": "carrot" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Zha Jiang Mian",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 4, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "pork or turkey" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 65, "item": "sweet bean sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 32, "item": "ground bean paste" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "sweet soy sauce" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 118, "item": "water" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": [
+      "Serve with noodles, veggies, and cucumber strands."
+    ]
+  },
+  {
+    "title": "Taco Potion",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Potion",
+        "items": [
+          { "qty": 2, "unit": "tbsp", "mass_g": null, "item": "chili powder" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "cumin" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "cornstarch" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "paprika" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "coriander" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "cayenne" }
+        ]
+      },
+      {
+        "group": "Meat",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "onion" },
+          { "qty": 2, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "ground meat" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 160, "item": "beef broth" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Salt Baked Chicken",
+    "tags": ["dinner", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "cooking wine" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "chicken" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Season chicken inside and out with salt and sugar.",
+      "Pour soy sauce and cooking wine into bottom of Instant Pot.",
+      "Rotate chicken; cook and use natural release."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Chana Dal Hummus",
+    "tags": ["dip", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "chana dal" },
+          { "qty": 3, "unit": "cup", "mass_g": 710, "item": "water" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 60, "item": "tahini" },
+          { "qty": 3, "unit": "tsp", "mass_g": 15, "item": "lemon juice" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "olive oil" },
+          { "qty": 1, "unit": "clove", "mass_g": null, "item": "garlic" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "sea salt" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "cumin/coriander" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "paprika" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cook water and dal in Instant Pot for 15 min at high pressure.",
+      "Strain and cool before processing."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Pai Gwut",
+    "tags": ["dinner", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "pork ribs" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "cornstarch" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "soy sauce" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "black bean sauce" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "garlic" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "sugar" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Soak ribs in water and rinse.",
+      "Combine ingredients and marinate ribs.",
+      "Pan fry to sear.",
+      "Cook ribs in Instant Pot on rice setting (12 min), natural release."
+    ],
+    "notes": [
+      "Take leftover sauce from pan and add soy sauce, water, cornstarch, and sugar to make a sauce."
+    ]
+  },
+  {
+    "title": "Yook Bang",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "ground pork" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "mui choy" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "mushrooms" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "soy sauce" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "sesame oil" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "white pepper" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "cornstarch" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "sugar" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Add a little water to the pork.",
+      "Soak and wash the mui choy; chop and pan fry slightly for better flavour.",
+      "Mix everything together and steam."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Crack Slaw",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "chicken breast" },
+          { "qty": 16, "unit": "oz", "mass_g": 454, "item": "shredded cabbage" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "medium onion, finely chopped" },
+          { "qty": 4, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "grated ginger" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "olive oil" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "soy sauce" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sesame oil" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "rice vinegar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sriracha" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Apple Muffins",
+    "tags": ["baking", "breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "unsalted butter" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "granulated sugar" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "brown sugar" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "yogurt" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "whole wheat flour" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "all-purpose flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "large apples, chopped" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Bake at 375°F."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Mango Pudding",
+    "tags": ["dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "mango pulp" },
+          { "qty": 4, "unit": "cup", "mass_g": 946, "item": "hot water" },
+          { "qty": 2, "unit": "cup", "mass_g": 473, "item": "cold water" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "gelatin (6 packets)" },
+          { "qty": 500, "unit": "mL", "mass_g": 500, "item": "whipping cream" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Vegetable Barley Soup",
+    "tags": ["soup", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "medium onion" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "carrots" },
+          { "qty": 1, "unit": "stalk", "mass_g": null, "item": "celery" },
+          { "qty": 8, "unit": "oz", "mass_g": 227, "item": "mushrooms" },
+          { "qty": 2, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 8, "unit": "cup", "mass_g": 1920, "item": "vegetable broth" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "dried chickpeas" },
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "diced tomatoes" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "barley" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 100, "item": "corn" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "basil" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "oregano" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "bay leaf" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 95, "item": "frozen peas" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sauté veg.",
+      "Combine in Instant Pot and cook for 15 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Lemon Bar 2",
+    "tags": ["dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Crust",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "butter" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "sugar" },
+          { "qty": 1, "unit": "pinch", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Custard",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "sugar" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 15, "item": "flour" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "lemons, juice and zest" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cream together butter, sugar, and salt; add and mix flour for crust.",
+      "Bake crust at 300°F for 15–25 min.",
+      "Combine sugar, flour, and baking powder for custard; add lemon and eggs.",
+      "Add custard to crust and bake at 325°F for 30–45 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Portuguese Tarts",
+    "tags": ["dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 6, "unit": "", "mass_g": null, "item": "egg yolks" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "sugar" },
+          { "qty": 3.33, "unit": "tbsp", "mass_g": 27, "item": "cornstarch" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla bean extract" },
+          { "qty": 370, "unit": "mL", "mass_g": 370, "item": "whipping cream" },
+          { "qty": 250, "unit": "mL", "mass_g": 250, "item": "milk" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix together egg yolks, sugar, cornstarch, and vanilla.",
+      "Heat whipping cream and milk on low until bubbles form.",
+      "Combine slowly, sieve mixture, and cool in fridge 30 min.",
+      "Fill shells and bake at 350°F for 30 min. May need to broil at the end."
+    ],
+    "notes": [
+      "Can use 1 sheet of puff pastry, rolled out and laid in muffin tins (makes 15–16)."
+    ]
+  },
+  {
+    "title": "Lemongrass Chicken",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "tineats",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "stalk", "mass_g": null, "item": "lemongrass, white part only, bruised and sliced" },
+          { "qty": 2, "unit": "cloves", "mass_g": null, "item": "garlic, minced" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "lime juice" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "fish sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "soy sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "brown sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "vegetable oil" },
+          { "qty": 1.5, "unit": "lb", "mass_g": 680, "item": "chicken meat" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Fish Sauce",
+    "tags": ["sauce"],
+    "yield": "",
+    "source": "tineats",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "fish sauce" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 60, "item": "rice vinegar" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "white sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 118, "item": "water" },
+          { "qty": 2, "unit": "cloves", "mass_g": null, "item": "garlic" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "red bird's eye chili (or chili sauce)" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "lime juice" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Tapioca Pudding",
+    "tags": ["dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Crust",
+        "items": [
+          { "qty": 40, "unit": "g", "mass_g": 40, "item": "butter" },
+          { "qty": 80, "unit": "g", "mass_g": 80, "item": "shortening" },
+          { "qty": 125, "unit": "g", "mass_g": 125, "item": "sugar" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "evaporated milk" },
+          { "qty": 200, "unit": "g", "mass_g": 200, "item": "flour" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking powder" }
+        ]
+      },
+      {
+        "group": "Tapioca",
+        "items": [
+          { "qty": 100, "unit": "g", "mass_g": 100, "item": "tapioca pearls" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 32, "item": "custard powder" },
+          { "qty": 200, "unit": "mL", "mass_g": 200, "item": "milk" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 100, "unit": "mL", "mass_g": 100, "item": "evaporated milk" },
+          { "qty": 300, "unit": "mL", "mass_g": 300, "item": "homo milk (+)" },
+          { "qty": 100, "unit": "g", "mass_g": 100, "item": "sugar" },
+          { "qty": 40, "unit": "g", "mass_g": 40, "item": "butter" }
+        ]
+      }
+    ],
+    "instructions": [
+      "For crust: cream butter, shortening, and sugar; add eggs and evaporated milk.",
+      "Add dry ingredients 1/3 at a time; wrap in plastic and refrigerate.",
+      "For tapioca: cook pearls partway until white in the middle, then strain.",
+      "Combine custard powder, milk, and eggs.",
+      "Combine evaporated milk, homo milk, sugar, and butter; heat over low heat.",
+      "Add custard powder/milk mixture, turn up to medium, stir constantly until thick, and add tapioca.",
+      "Roll crust, brush with yolk, and bake at 400°F for 15 min with foil on, then 10–15 min uncovered."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Clumpy Granola Muesli",
+    "tags": ["breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 5, "unit": "cup", "mass_g": 450, "item": "oats or coconut" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "nuts or seeds" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "spice (cinnamon or nutmeg)" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 75, "item": "fat (butter or oil)" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 110, "item": "sweetener (honey or syrup)" },
+          { "qty": 1, "unit": "pinch", "mass_g": null, "item": "salt" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 75, "item": "dried fruit" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "flavouring (vanilla, almond)" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "egg whites" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine ingredients, mixing egg whites in last.",
+      "Leave a hole in the middle of the baking sheet.",
+      "Bake at 280°F for 45 min; cool in oven."
+    ],
+    "notes": [
+      "Kids like dried fruit unbaked."
+    ]
+  },
+  {
+    "title": "Taiwanese Braised Pork",
+    "tags": ["dinner", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "pork (belly or ground)" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "oil" },
+          { "qty": 3, "unit": "slices", "mass_g": null, "item": "ginger" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "garlic" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "dark soy sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "Shaoxing wine" },
+          { "qty": 1, "unit": "stick", "mass_g": null, "item": "cinnamon" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "star anise" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "rock or brown sugar" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "mushrooms" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 160, "item": "hot water" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Brown pork.",
+      "Add all into Instant Pot; cook on high pressure 20–30 min, natural release.",
+      "Sauté to reduce."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Cornbread",
+    "tags": ["baking"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 10, "unit": "tbsp", "mass_g": 142, "item": "butter, melted" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "butter (to swirl in pan)" },
+          { "qty": 2, "unit": "cup", "mass_g": 280, "item": "cornmeal" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "flour" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 360, "item": "buttermilk" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine dry ingredients and mix with liquids.",
+      "Preheat skillet and swirl in 2 tbsp butter.",
+      "Bake at 450°F for 20 min."
+    ],
+    "notes": [
+      "Can sub 1 cup + 2 tbsp yogurt + water for buttermilk."
+    ]
+  },
+  {
+    "title": "Spiced Nuts",
+    "tags": ["snack"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "chili powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "cayenne" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "sugar" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg white" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix together everything except the egg white.",
+      "Beat egg white until frothy and combine.",
+      "Bake at 300°F for 30 min. Cool and keep in airtight container."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Tangzhong Buns",
+    "tags": ["baking", "bread"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Tangzhong",
+        "items": [
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "water" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "milk" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 15, "item": "flour" }
+        ]
+      },
+      {
+        "group": "Dough",
+        "items": [
+          { "qty": 2.5, "unit": "cup", "mass_g": 300, "item": "flour" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 16, "item": "milk powder (optional)" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "sugar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "yeast" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "milk" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "large egg" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 57, "item": "butter" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Tangzhong: stir together and heat until you see lines as you stir.",
+      "Combine dough ingredients and mix with tangzhong.",
+      "Knead until elastic (windowpane effect).",
+      "Rest 60–90 min in a greased bowl.",
+      "Shape and rise 40–50 min.",
+      "Brush with egg wash, bake at 350°F for 25 min, then brush with sugar wash."
+    ],
+    "notes": [
+      "For wiener buns, pan fry wieners first."
+    ]
+  },
+  {
+    "title": "Shake and Bake",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 227, "unit": "g", "mass_g": 227, "item": "panko" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 24, "item": "cornstarch" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 15, "item": "flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "celery salt" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "onion powder" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "paprika" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "each basil, oregano, thyme, pepper" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "canola oil" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Crackers",
+    "tags": ["baking"],
+    "yield": "",
+    "source": "Pioneer Woman",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 3, "unit": "cup", "mass_g": 360, "item": "flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "sugar" },
+          { "qty": 2.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 57, "item": "fat" },
+          { "qty": 1, "unit": "cup", "mass_g": 237, "item": "water" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "toppings" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine ingredients.",
+      "Roll with pasta maker.",
+      "Bake at 450°F."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Chickpea Fries",
+    "tags": ["snack"],
+    "yield": "",
+    "source": "Cooking by laptop",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 473, "item": "water" },
+          { "qty": 1, "unit": "cup", "mass_g": 92, "item": "chickpea flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "cumin" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Brush pan with oil.",
+      "Bring salt and water to a boil; add cumin.",
+      "Slowly whisk in chickpea flour; simmer until smooth and thick.",
+      "Pour in pan and refrigerate 1 hr; cut into fries.",
+      "Arrange in air fryer without stacking; oil and fry 10 min, flip, and cook 5 min more."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Deep Fry Batter",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.75, "unit": "cup", "mass_g": 90, "item": "flour" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 16, "item": "cornstarch" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "seasoning salt (salt, oregano, paprika)" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 178, "item": "water" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Char Siu",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "Daddy Lau",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 907, "unit": "g", "mass_g": 907, "item": "pork shoulder, cut into strips and stabbed" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "garlic salt (3 parts salt, 1 part garlic powder)" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 50, "item": "brown sugar" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 36, "item": "oyster sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "light soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 16, "item": "hoisin sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "red wine" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "Shaoxing wine" },
+          { "qty": 1, "unit": "cube", "mass_g": null, "item": "red fermented bean curd" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "five spice powder" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Marinate overnight.",
+      "Bake at 425°F for 15 min, then baste with marinade.",
+      "Cook for 15 min, baste with marinade.",
+      "Cook for 10 min, baste with honey and water.",
+      "Cook for 5 min, baste with honey and water."
+    ],
+    "notes": [
+      "Alternate cooking: 7 min Instant Pot, then baste and bake for char."
+    ]
+  },
+  {
+    "title": "Chickpea Cracker",
+    "tags": ["snack"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 184, "item": "chickpea flour" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "pepper" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "onion powder" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "paprika" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 20, "item": "nutritional yeast" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 55, "item": "oil" },
+          { "qty": 5, "unit": "tbsp", "mass_g": 75, "item": "warm water (4–6 tbsp)" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": [
+      "If it needs more salt, can add another 1/2 tsp."
+    ]
+  },
+  {
+    "title": "Phnom Penh Chicken Wings",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "Tiffycooks",
+    "ingredients": [
+      {
+        "group": "Wings",
+        "items": [
+          { "qty": 1.5, "unit": "lb", "mass_g": 680, "item": "chicken wings" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.5, "unit": "tbsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 40, "item": "rice flour" }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          { "qty": 6, "unit": "cloves", "mass_g": null, "item": "minced garlic" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "fish sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "red pepper flakes" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "white pepper" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "limes, juiced" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "cilantro" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Air fry at 350°F for 12 min, then at 400°F for 10–15 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Vegan Crunchwrap Supreme",
+    "tags": ["dinner", "vegetarian"],
+    "yield": "",
+    "source": "Rainbow Plant Life",
+    "ingredients": [
+      {
+        "group": "Vegan Taco Meat",
+        "items": [
+          { "qty": 0.67, "unit": "cup", "mass_g": 130, "item": "green or brown lentils" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 30, "item": "walnuts" },
+          { "qty": 0.5, "unit": "", "mass_g": null, "item": "onion, chopped" },
+          { "qty": 8, "unit": "oz", "mass_g": 227, "item": "mushrooms, chopped" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "flaxseed" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 15, "item": "nutritional yeast" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "pepper to taste" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "paprika" },
+          { "qty": 2.5, "unit": "tbsp", "mass_g": null, "item": "taco seasoning (2–3 tbsp)" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "mushroom powder" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "beef concentrate" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Boil lentils 8–10 min (slightly undercook); drain and pulse in food processor.",
+      "Toast walnuts and pulse to crumb in food processor; chop mushrooms in food processor with walnuts.",
+      "Mix all Vegan Taco Meat ingredients together, crumble, and pan fry.",
+      "Assemble from bottom: tortilla, \"meat\", nacho cheese, tostada/chip, nacho cheese, tomato/lettuce, guac/salsa/cilantro, extra flap. Fold and fry."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Vegan Nacho Cheese",
+    "tags": ["dip", "vegetarian"],
+    "yield": "",
+    "source": "Rainbow Plant Life",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 135, "item": "cashews, soaked overnight" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "yogurt" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "salsa" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "water" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "cumin" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "chili powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "paprika" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 10, "item": "nutritional yeast" },
+          { "qty": 2, "unit": "tbsp", "mass_g": null, "item": "pickled jalapeños" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "jalapeño brine" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix in blender."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Cantonese Chow Mein",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "Made With Lau",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": 12, "unit": "oz", "mass_g": 340, "item": "noodles" },
+          { "qty": 0.5, "unit": "", "mass_g": null, "item": "onion" },
+          { "qty": 5, "unit": "pieces", "mass_g": null, "item": "green onions" },
+          { "qty": 4, "unit": "oz", "mass_g": 113, "item": "bean sprouts" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sesame oil" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 42, "item": "corn oil" }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "dark soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "light soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 18, "item": "oyster sauce" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "water" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Steam noodles 10 min on high heat; dump in water 15–30 sec, drain, and fluff.",
+      "Cut green onions, separating white and green parts.",
+      "Heat oil in wok until shimmering; stir fry green onion bottoms and onions 1 min, remove.",
+      "Add oil and noodles; cook 3 min until bottom is crispy. Flip, add oil, cook 3 min until other side is crispy.",
+      "Push noodles aside; add bean sprouts 30–45 sec, then green onions and onions 1–2 min.",
+      "Add sauce (1 min), then sesame oil."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sushi Rice 2",
+    "tags": ["side"],
+    "yield": "",
+    "source": "Alton Brown",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 360, "item": "cooked rice" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "rice vinegar" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "kosher salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix vinegar, sugar, and salt together; stir into rice and let cool."
+    ],
+    "notes": [
+      "1 1/3 cup rice is optimal. Equivalent to 2 mucks."
+    ]
+  },
+  {
+    "title": "Kimchi Stew",
+    "tags": ["soup", "dinner"],
+    "yield": "",
+    "source": "Tiffycooks",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "sesame oil" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "Korean chili flakes" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "green onion white" },
+          { "qty": 1, "unit": "cup", "mass_g": 150, "item": "kimchi, chopped" },
+          { "qty": 2, "unit": "cloves", "mass_g": null, "item": "garlic, chopped" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "green onion green" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "chicken stock" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "fish sauce" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "soy sauce" },
+          { "qty": 1, "unit": "pack", "mass_g": null, "item": "tofu" }
+        ]
+      },
+      {
+        "group": "Add-ons",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "egg, seafood, or other meat" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sauté sesame oil, chili flakes, green onion white, and kimchi.",
+      "Combine everything and boil."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Pumpkin Shaped Pumpkin Bread",
+    "tags": ["baking", "bread"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "warm milk" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "brown sugar" },
+          { "qty": 4.5, "unit": "tsp", "mass_g": null, "item": "yeast" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "oil" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 180, "item": "pumpkin puree" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 3, "unit": "cup", "mass_g": 360, "item": "flour" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine yeast, milk, and brown sugar; allow to proof.",
+      "Mix in oil, pumpkin, egg, cinnamon, and salt; slowly add flour and knead 10 min.",
+      "Add optional raisins; proof 1 hr in oiled bowl.",
+      "Shape into loaf, cut slits for pumpkin look, add cinnamon stick stem, rise 15–30 min, and brush with egg wash (+ water).",
+      "Bake at 350°F: 30 min for full loaf, 25 min for half loaf."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Lasagna",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Dough",
+        "items": [
+          { "qty": 4, "unit": "cup", "mass_g": 480, "item": "flour" },
+          { "qty": 5, "unit": "", "mass_g": null, "item": "eggs" }
+        ]
+      },
+      {
+        "group": "Red Sauce",
+        "items": [
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "tomato paste" },
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "diced tomatoes" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "meat, onion, garlic, other veg, bay leaf, basil, oregano, salt, pepper" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "broth" }
+        ]
+      },
+      {
+        "group": "White Sauce",
+        "items": [
+          { "qty": 4, "unit": "tbsp", "mass_g": 57, "item": "butter" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 30, "item": "flour" },
+          { "qty": 3.5, "unit": "cup", "mass_g": 840, "item": "milk" },
+          { "qty": 1, "unit": "cup", "mass_g": 100, "item": "Parmesan" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Make dough in mixer (may need extra liquid); cover, refrigerate, and roll to thickness level 5.",
+      "Red sauce: blend tomato paste and diced tomatoes; mix in everything else.",
+      "Build from bottom: red, noodle, white, Parmesan, noodle, red, noodle, white, Parmesan, noodle, red, Parmesan.",
+      "Bake at 350°F for 1 hour covered."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Waffle Bowl",
+    "tags": ["breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "cup", "mass_g": 240, "item": "flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "egg yolks" },
+          { "qty": 2, "unit": "cup", "mass_g": 480, "item": "milk" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 75, "item": "melted butter" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "egg whites" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine dry ingredients; mix in egg yolks, milk, and melted butter.",
+      "Beat egg whites until stiff and fold in.",
+      "Use 1/4 cup batter for each waffle."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Hot Pot Sauce",
+    "tags": ["sauce"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "tbsp", "mass_g": 32, "item": "sesame paste" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "sa cha sauce" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "minced garlic" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "leek sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "red bean curd" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "sweet paste" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "sugar" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "coriander, green onion, sesame (to top)" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Thin sesame paste with water.",
+      "Combine everything else and top with coriander, green onion, and sesame."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Garlic Sesame Noodle",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "noodles" }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "brown sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "dark soy sauce" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 18, "item": "oyster sauce" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "white pepper" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "ginger" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "garlic" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine sauce and cook noodles.",
+      "Combine all and drizzle with sesame oil."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Breakfast Sausage",
+    "tags": ["breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "pork" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.75, "unit": "tsp", "mass_g": null, "item": "black pepper" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "sage" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "thyme" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "chili flakes" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "nutmeg" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sugar" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Grind together all the spices and mix with pork."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Butter Tarts",
+    "tags": ["dessert", "baking"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 30, "unit": "", "mass_g": null, "item": "tart shells, docked" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 225, "item": "soaked raisins" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 75, "item": "butter, melted" },
+          { "qty": 1, "unit": "cup", "mass_g": 340, "item": "corn syrup" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 133, "item": "sugar" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Bake for 6 min at 425°F, then for 10–15 min at 350°F until set."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sour \"Cream\"",
+    "tags": ["dip"],
+    "yield": "",
+    "source": "Oh She Glows",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 135, "item": "raw cashews, soaked" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 118, "item": "water" },
+          { "qty": 4, "unit": "tsp", "mass_g": 20, "item": "lemon juice" },
+          { "qty": 0.67, "unit": "tsp", "mass_g": null, "item": "apple cider vinegar" },
+          { "qty": 0.33, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Drain and rinse cashews.",
+      "Blend all ingredients until super smooth."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sunshine Bars",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Crust",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "butter" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "sugar" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 1, "unit": "pinch", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Filling",
+        "items": [
+          { "qty": 2, "unit": "", "mass_g": null, "item": "lemons, zest and juice" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 150, "item": "sugar" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 24, "item": "flour" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Crust: cream butter and sugar; add flour and salt. Bake at 350°F for 15–20 min until golden brown.",
+      "Filling: combine all and pour over crust.",
+      "Bake at 350°F for 18–20 min until not jiggly."
+    ],
+    "notes": [
+      "Can eat hot or cold."
+    ]
+  },
+  {
+    "title": "Pizza Buns",
+    "tags": ["baking"],
+    "yield": "",
+    "source": "Sally's Baking Addiction",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.33, "unit": "cup", "mass_g": 315, "item": "warm water" },
+          { "qty": 2.25, "unit": "tsp", "mass_g": null, "item": "yeast" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "sugar" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "olive oil" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 3.5, "unit": "cup", "mass_g": 420, "item": "flour" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix warm water, yeast, and sugar; rest 5 min.",
+      "Mix in olive oil, salt, and flour; knead.",
+      "Rise 60–90 min until doubled.",
+      "Roll, brush with olive oil, add pizza sauce and filling; rest 25 min (cold) or cut into pan.",
+      "Bake at 400°F for 15–20 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Mango Mousse Cake",
+    "tags": ["dessert", "baking"],
+    "yield": "",
+    "source": "Whisked Away Kitchen",
+    "ingredients": [
+      {
+        "group": "Crust",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 150, "item": "graham cracker crumbs" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "granulated sugar" },
+          { "qty": 5, "unit": "tbsp", "mass_g": 71, "item": "unsalted butter" }
+        ]
+      },
+      {
+        "group": "Filling",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 360, "item": "mango puree" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "lime juice" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 50, "item": "granulated sugar" },
+          { "qty": 0.25, "unit": "oz", "mass_g": 7, "item": "powdered gelatin (1 envelope)" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "water" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "heavy cream" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Line 7\" springform pan with parchment; combine crust ingredients and press into pan.",
+      "Bake crust 10 min at 320°F.",
+      "Combine mango puree, lime juice, and sugar; let sit 15 min.",
+      "Bloom gelatin in water; dissolve by microwaving and stirring as needed.",
+      "Beat heavy cream until stiff peaks; fold into mango mixture half at a time.",
+      "Pour mousse into pan and set in fridge for 3 hours."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Naan",
+    "tags": ["bread"],
+    "yield": "",
+    "source": "tineats",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "yeast" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 118, "item": "warm water" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "sugar" },
+          { "qty": 0.5, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "milk" },
+          { "qty": 1.75, "unit": "cup", "mass_g": 210, "item": "flour" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "butter, melted" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Bloom yeast in water and sugar.",
+      "Mix egg and milk; add to yeast.",
+      "Mix in flour and salt just enough to incorporate into a ball; proof 1–1.5 hours.",
+      "Cut into 6 pieces, shape into balls, and proof 15 min warm and covered.",
+      "Roll and fry on hot pan lightly oiled. Optionally brush with butter and sprinkle with cilantro."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Crispy Waffle",
+    "tags": ["breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 180, "item": "flour" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 64, "item": "cornstarch" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "cup", "mass_g": 480, "item": "buttermilk" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 146, "item": "oil" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": [
+      "Apple Cinnamon version: sub brown sugar for white, add 3 tsp cinnamon, bit of nutmeg, and 1 grated apple. Chocolate version: add 2 tbsp cocoa and 3 tbsp brown sugar."
+    ]
+  },
+  {
+    "title": "Chocolate Coffee Cake",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Batter",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "butter or margarine" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "sugar" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 2, "unit": "cup", "mass_g": 240, "item": "flour" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "sour cream or yogurt" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 85, "item": "chocolate chips" }
+        ]
+      },
+      {
+        "group": "Topping",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "brown sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "cocoa" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 57, "item": "butter or margarine" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 85, "item": "chocolate chips" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "chopped nuts" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cream butter and sugar; cream eggs and vanilla, then combine.",
+      "Incorporate dry ingredients; stir in yogurt and chocolate chips.",
+      "Mix topping ingredients into a crumble.",
+      "Assemble from bottom: batter, topping, batter, topping.",
+      "Bake in 9×13 pan at 350°F for 45 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Wonton",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "Made With Lau",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 340, "unit": "g", "mass_g": 340, "item": "pork" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 16, "item": "cornstarch" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "white pepper" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "sugar" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 18, "item": "oyster sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "water" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "chicken bouillon" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 14, "item": "sesame oil" },
+          { "qty": 113, "unit": "g", "mass_g": 113, "item": "shrimp" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "cornstarch" },
+          { "qty": 1, "unit": "dash", "mass_g": null, "item": "white pepper" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "scallions" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix pork, 2 tbsp cornstarch, salt, 1/2 tsp white pepper, sugar, oyster sauce, water, and chicken bouillon; add sesame oil.",
+      "Mix shrimp, 1 tsp cornstarch, and dash white pepper together; place on top of meat.",
+      "Chop scallions and place on top of meat. Rest at least 30 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Extra Chewy Extra Chocolaty Chocolate Chip Cookies",
+    "tags": ["dessert", "baking", "cookies"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "softened butter" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 67, "item": "brown sugar" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 67, "item": "granulated sugar" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 1.25, "unit": "cup", "mass_g": 150, "item": "flour" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 1, "unit": "cup", "mass_g": 170, "item": "chocolate chips" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Beat together butter and sugars; add egg and vanilla.",
+      "Combine dry ingredients and stir into wet; add chocolate chips.",
+      "Form into a log, wrap in parchment paper, and refrigerate 2 hours.",
+      "Cut log into slices and place spaced slightly apart on ungreased baking sheet.",
+      "Bake at 375°F for 8–10 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Brownies",
+    "tags": ["dessert", "baking"],
+    "yield": "",
+    "source": "Love and Lemons",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 300, "item": "white sugar" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 90, "item": "flour" },
+          { "qty": 0.67, "unit": "cup", "mass_g": 56, "item": "cocoa powder" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "powdered sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 85, "item": "chocolate chips" },
+          { "qty": 0.75, "unit": "tsp", "mass_g": null, "item": "sea salt" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 110, "item": "oil" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "water" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "vanilla" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine dry ingredients; whisk together wet ingredients and mix dry into wet.",
+      "Refrigerate overnight for a better crust.",
+      "Pour into parchment-lined square pan and bake at 325°F for 40–48 min.",
+      "Cool in fridge before cutting."
+    ],
+    "notes": [
+      "Can replace powdered sugar with white sugar, but must refrigerate overnight."
+    ]
+  },
+  {
+    "title": "Pie Crust",
+    "tags": ["dessert", "baking"],
+    "yield": "6 crusts",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 5.5, "unit": "cup", "mass_g": 660, "item": "all-purpose flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "shortening or lard" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 15, "item": "vinegar" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "water (enough to make 1 cup total liquid with vinegar and egg)" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix together flour and salt; cut shortening into flour.",
+      "Combine vinegar, egg, and enough water to make 1 cup liquid.",
+      "Incorporate liquid gradually with minimal manipulation; add extra water as needed to form dough."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Hot Chocolate Sauce",
+    "tags": ["sauce"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 355, "item": "water" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 300, "item": "sugar" },
+          { "qty": 1, "unit": "cup", "mass_g": 85, "item": "cocoa" },
+          { "qty": 1, "unit": "dash", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine all except vanilla; cook on low heat until simmering.",
+      "Remove from heat and add vanilla."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Lotus Root Soup",
+    "tags": ["soup"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "pork, lotus roots, dried squid, ginger, goji berries" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Watercress Soup",
+    "tags": ["soup"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "pork, lam hung buck hung, honey date, ginger, tangerine peel, carrot, potato, watercress" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Boil pork, lam hung buck hung, honey date, ginger, and tangerine peel.",
+      "Add carrot, potato, and watercress for the last hour."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Carrot Green Onion Soup",
+    "tags": ["soup"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "carrot, green carrot/radish, ginger, lam hung buck hung, sweet fig, tangerine peel" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Dill Pickle Cashew Dip",
+    "tags": ["dip"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Sauce",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 200, "item": "raw cashews, soaked and drained" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 118, "item": "water" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "lemon juice" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "Worcestershire sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 10, "item": "nutritional yeast" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "onion powder" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "dill juice" }
+        ]
+      },
+      {
+        "group": "Fillings",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "green onion, sliced" },
+          { "qty": 3.5, "unit": "", "mass_g": null, "item": "dill pickles, chopped (3–4)" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "dried dill" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Blend the sauce ingredients.",
+      "Combine all."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Cream Cheese Frosting",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "unsalted butter" },
+          { "qty": 1, "unit": "cup", "mass_g": 227, "item": "cream cheese (1 brick)" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "granulated sugar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix butter and cream cheese at room temp.",
+      "Add granulated sugar slowly on medium."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Double Chocolate Layer Cake",
+    "tags": ["dessert", "baking"],
+    "yield": "",
+    "source": "Barefoot Contessa",
+    "ingredients": [
+      {
+        "group": "Dry",
+        "items": [
+          { "qty": 1.75, "unit": "cup", "mass_g": 210, "item": "flour" },
+          { "qty": 2, "unit": "cup", "mass_g": 400, "item": "sugar" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 64, "item": "cocoa powder" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" }
+        ]
+      },
+      {
+        "group": "Wet",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 240, "item": "buttermilk" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 110, "item": "vegetable oil" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" },
+          { "qty": 1, "unit": "cup", "mass_g": 237, "item": "fresh brewed coffee" }
+        ]
+      },
+      {
+        "group": "Cream",
+        "items": [
+          { "qty": 2.25, "unit": "cup", "mass_g": 540, "item": "heavy cream" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 67, "item": "sugar" },
+          { "qty": 0.375, "unit": "cup", "mass_g": 32, "item": "cocoa (1/4 cup + 1/8 cup)" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine dry ingredients; combine wet ingredients except coffee.",
+      "Beat wet into dry, then slowly beat coffee in.",
+      "Divide between two 8\" round cake pans.",
+      "Bake at 350°F for 35 min (check at 30 min).",
+      "Whip cream ingredients and assemble both layers flat side up."
+    ],
+    "notes": [
+      "Can reduce sugar to 1 1/3 cup. Can reduce sugar in the cream as well."
+    ]
+  }
 ]
