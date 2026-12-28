@@ -35,9 +35,16 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       max-width: 720px;
       margin: 0 auto 10px;
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
     }
     h1 {
       margin: 0;
@@ -157,6 +164,7 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: center;
       gap: 8px;
       margin-bottom: 12px;
       padding: 8px;
@@ -165,6 +173,8 @@
     }
     .btn-group {
       display: flex;
+      flex-wrap: wrap;
+      align-items: center;
       gap: 4px;
     }
     .tool-btn {
@@ -180,6 +190,24 @@
       background: var(--accent);
       color: #fff;
       border-color: var(--accent);
+    }
+    .custom-mult-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .custom-mult-input {
+      width: 68px;
+      padding: 5px 8px;
+      font-size: 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--card);
+      color: var(--text);
+    }
+    .custom-mult-input.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
     }
     h3 {
       margin: 14px 0 6px;
@@ -228,6 +256,47 @@
       font-size: 0.9rem;
       border-radius: 4px;
     }
+    .personal-notes {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .personal-notes-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .personal-notes h3 {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    .notes-hint {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .note-save-status {
+      font-size: 0.75rem;
+      color: #16a34a;
+      font-weight: 500;
+    }
+    .personal-note-input {
+      width: 100%;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fafafa;
+      color: var(--text);
+      resize: vertical;
+    }
+    .personal-note-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: var(--card);
+    }
     .top-btn {
       position: fixed;
       bottom: 18px;
@@ -244,9 +313,10 @@
       z-index: 30;
     }
     @media print {
-      header, .top-btn, .toolbar, .toc-card { display: none !important; }
+      header, .top-btn, .toolbar, .toc-card, .notes-hint, .note-save-status { display: none !important; }
       body { background: #fff; padding: 0; }
       .recipe-card { border: none; break-inside: avoid; }
+      .personal-note-input { border: none; background: #fff; padding: 0; resize: none; }
     }
   </style>
 </head>
@@ -254,7 +324,12 @@
   <header>
     <div class="header-top">
       <h1>Recipe Book</h1>
-      <button id="wakeBtn" class="wake-btn" type="button">Screen Awake: Off</button>
+      <div class="header-actions">
+        <button id="exportNotesBtn" class="wake-btn" type="button">Export Notes</button>
+        <button id="importNotesBtn" class="wake-btn" type="button">Import Notes</button>
+        <input id="importNotesInput" type="file" accept="application/json,.json" hidden />
+        <button id="wakeBtn" class="wake-btn" type="button">Screen Awake: Off</button>
+      </div>
     </div>
     <div class="controls">
       <input type="search" id="searchInput" placeholder="Search recipes or ingredients..." />
@@ -277,6 +352,8 @@
     let activeTag = "All";
     let wakeLock = null;
     const recipeState = {};
+    const PRESETS = [0.5, 1, 2, 3];
+    const NOTE_PREFIX = "recipe_note_";
 
     const FRACTIONS = [
       [0.25, "¼"], [0.33, "⅓"], [0.5, "½"],
@@ -296,6 +373,20 @@
         }
       }
       return Number(num.toFixed(2)).toString();
+    }
+
+    function parseMultiplier(raw) {
+      const cleaned = raw.trim();
+      if (!cleaned) return null;
+      if (cleaned.includes("/")) {
+        const parts = cleaned.split("/").map(p => parseFloat(p.trim()));
+        if (parts.length === 2 && Number.isFinite(parts[0]) && Number.isFinite(parts[1]) && parts[0] > 0 && parts[1] > 0) {
+          return parts[0] / parts[1];
+        }
+        return null;
+      }
+      const num = parseFloat(cleaned);
+      return Number.isFinite(num) && num > 0 ? num : null;
     }
 
     function slugify(str) {
@@ -359,8 +450,9 @@
 
       filtered.forEach(r => {
         const id = slugify(r.title);
-        if (!recipeState[id]) recipeState[id] = { mult: 1, mode: "volume" };
+        if (!recipeState[id]) recipeState[id] = { mult: 1, mode: "volume", customRaw: "" };
         const st = recipeState[id];
+        const isCustom = !PRESETS.includes(st.mult);
 
         const li = document.createElement("li");
         const tagsPreview = (r.tags || []).join(", ");
@@ -376,10 +468,25 @@
         if (r.yield) metaParts.push(`<strong>Yield:</strong> ${r.yield}`);
         if (r.source) metaParts.push(`<strong>Source:</strong> ${r.source}`);
 
-        const multButtons = [0.5, 1, 2, 3].map(m => {
+        const multButtons = PRESETS.map(m => {
           const label = m === 0.5 ? "½×" : `${m}×`;
           return `<button class="tool-btn ${st.mult === m ? "active" : ""}" data-id="${id}" data-mult="${m}">${label}</button>`;
         }).join("");
+
+        const customMultHtml = `
+          <span class="custom-mult-wrap">
+            <input
+              type="text"
+              class="custom-mult-input ${isCustom ? "active" : ""}"
+              data-custom-input="${id}"
+              value="${isCustom ? st.customRaw : ""}"
+              placeholder="e.g. 1.5"
+              inputmode="decimal"
+              aria-label="Custom multiplier for ${r.title}"
+            />
+            <button class="tool-btn ${isCustom ? "active" : ""}" type="button" data-custom-apply="${id}">× Go</button>
+          </span>
+        `;
 
         const modeButtons = `
           <button class="tool-btn ${st.mode === "volume" ? "active" : ""}" data-id="${id}" data-mode="volume">Vol</button>
@@ -407,6 +514,8 @@
           ? `<div class="notes"><strong>Notes:</strong> ${r.notes.join(" ")}</div>`
           : "";
 
+        const savedNote = localStorage.getItem(`${NOTE_PREFIX}${id}`) || "";
+
         card.innerHTML = `
           <div class="recipe-header">
             <h2 class="recipe-title">${r.title}</h2>
@@ -414,32 +523,143 @@
             <div class="recipe-tags">${(r.tags || []).map(t => `<span class="pill">${t}</span>`).join("")}</div>
           </div>
           <div class="toolbar">
-            <div class="btn-group">${multButtons}</div>
+            <div class="btn-group">${multButtons}${customMultHtml}</div>
             <div class="btn-group">${modeButtons}</div>
           </div>
           <h3>Ingredients</h3>
           ${ingsHtml}
           ${instHtml}
           ${notesHtml}
+          <div class="personal-notes">
+            <div class="personal-notes-header">
+              <h3>My Notes <span class="notes-hint">(saved on this device)</span></h3>
+              <span class="note-save-status" data-note-status="${id}"></span>
+            </div>
+            <textarea
+              class="personal-note-input"
+              rows="3"
+              data-note-input="${id}"
+              placeholder="Add tweaks, oven times, substitutions..."
+            >${savedNote.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</textarea>
+          </div>
         `;
         container.appendChild(card);
       });
 
       container.querySelectorAll("[data-mult]").forEach(btn => {
         btn.onclick = () => {
-          recipeState[btn.dataset.id].mult = parseFloat(btn.dataset.mult);
+          const id = btn.dataset.id;
+          recipeState[id].mult = parseFloat(btn.dataset.mult);
+          recipeState[id].customRaw = "";
           render();
         };
       });
+
+      function applyCustomMult(id) {
+        const input = container.querySelector(`[data-custom-input="${id}"]`);
+        const factor = parseMultiplier(input.value);
+        if (factor !== null) {
+          recipeState[id].mult = factor;
+          recipeState[id].customRaw = input.value.trim();
+          render();
+        }
+      }
+
+      container.querySelectorAll("[data-custom-apply]").forEach(btn => {
+        btn.onclick = () => applyCustomMult(btn.dataset.customApply);
+      });
+
+      container.querySelectorAll("[data-custom-input]").forEach(input => {
+        input.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            applyCustomMult(input.dataset.customInput);
+          }
+        });
+      });
+
       container.querySelectorAll("[data-mode]").forEach(btn => {
         btn.onclick = () => {
           recipeState[btn.dataset.id].mode = btn.dataset.mode;
           render();
         };
       });
+
+      container.querySelectorAll("[data-note-input]").forEach(textarea => {
+        let timer;
+        const id = textarea.dataset.noteInput;
+        const statusEl = container.querySelector(`[data-note-status="${id}"]`);
+        textarea.addEventListener("input", () => {
+          localStorage.setItem(`${NOTE_PREFIX}${id}`, textarea.value);
+          statusEl.textContent = "Saved";
+          clearTimeout(timer);
+          timer = setTimeout(() => {
+            statusEl.textContent = "";
+          }, 1500);
+        });
+      });
     }
 
     document.getElementById("searchInput").addEventListener("input", render);
+
+    document.getElementById("exportNotesBtn").addEventListener("click", () => {
+      const notes = {};
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key && key.startsWith(NOTE_PREFIX)) {
+          const val = localStorage.getItem(key);
+          if (val !== null && val.trim() !== "") {
+            notes[key] = val;
+          }
+        }
+      }
+      const count = Object.keys(notes).length;
+      if (count === 0) {
+        alert("No saved notes to export yet.");
+        return;
+      }
+      const blob = new Blob([JSON.stringify(notes, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "recipe-notes-backup.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    const importNotesInput = document.getElementById("importNotesInput");
+    document.getElementById("importNotesBtn").addEventListener("click", () => {
+      importNotesInput.value = "";
+      importNotesInput.click();
+    });
+
+    importNotesInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+            throw new Error("Invalid format");
+          }
+          let imported = 0;
+          Object.entries(parsed).forEach(([key, val]) => {
+            if (key.startsWith(NOTE_PREFIX) && typeof val === "string") {
+              localStorage.setItem(key, val);
+              imported++;
+            }
+          });
+          render();
+          alert(`Imported ${imported} note${imported === 1 ? "" : "s"}.`);
+        } catch {
+          alert("Could not import notes. Make sure you selected a valid JSON backup file.");
+        }
+      };
+      reader.readAsText(file);
+    });
 
     const wakeBtn = document.getElementById("wakeBtn");
     wakeBtn.addEventListener("click", async () => {
