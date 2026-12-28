@@ -635,5 +635,547 @@
       "Broil, then sprinkle sesame seeds on top."
     ],
     "notes": []
-  }
+  },
+  {
+    "title": "Lemon Orzo Soup",
+    "tags": ["soup", "dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 8, "unit": "cup", "mass_g": 1920, "item": "chicken broth" },
+          { "qty": 0.5, "unit": "lb", "mass_g": 227, "item": "chicken breast, chopped" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 80, "item": "lemon juice" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt, pepper, parsley" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Boil broth, fold in orzo on low heat.",
+      "Simmer 10 min.",
+      "Add chicken and simmer 10 min.",
+      "Temper eggs and stir into soup."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Hokkaido Milk Sandwich Loaf",
+    "tags": ["baking", "bread", "breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Levain",
+        "items": [
+          { "qty": 29, "unit": "g", "mass_g": 29, "item": "starter" },
+          { "qty": 47, "unit": "g", "mass_g": 47, "item": "milk" },
+          { "qty": 85, "unit": "g", "mass_g": 85, "item": "bread flour" }
+        ]
+      },
+      {
+        "group": "Dough",
+        "items": [
+          { "qty": 210, "unit": "g", "mass_g": 210, "item": "bread flour" },
+          { "qty": 210, "unit": "g", "mass_g": 210, "item": "all-purpose flour" },
+          { "qty": 52, "unit": "g", "mass_g": 52, "item": "sugar" },
+          { "qty": 10, "unit": "g", "mass_g": 10, "item": "malt powder" },
+          { "qty": 120, "unit": "g", "mass_g": 120, "item": "egg white" },
+          { "qty": 215, "unit": "g", "mass_g": 215, "item": "milk" },
+          { "qty": 7, "unit": "g", "mass_g": 7, "item": "sea salt" },
+          { "qty": 52, "unit": "g", "mass_g": 52, "item": "butter, softened" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix levain and rest on counter overnight.",
+      "Combine levain, flour, sugar, malt powder, milk, and egg white.",
+      "Allow to autolyze 30 min.",
+      "Add sea salt and butter.",
+      "Knead 13–15 min at speed 3–4 until windowpane.",
+      "Rise in buttered bowl 2 hours.",
+      "Fold and rest overnight in fridge.",
+      "Divide into 4 pieces, roll each into an oval, fold insides, and roll up.",
+      "Bench rest 10 min.",
+      "Unroll and roll up tighter; place seam down in pan.",
+      "Rise at room temp 6 hours until dough has tripled.",
+      "Bake at 350°F for 45 min. Brush with butter when warm."
+    ],
+    "notes": [
+      "If using little oven only bake 3/4 in loaf pan, or use big oven."
+    ]
+  },
+  {
+    "title": "IP Beef Barley Soup",
+    "tags": ["soup", "dinner", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "beef" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "onion" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "red wine" },
+          { "qty": 8, "unit": "oz", "mass_g": 227, "item": "mushrooms" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "peas" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "carrots" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "celery" },
+          { "qty": 0.75, "unit": "cup", "mass_g": 150, "item": "barley" },
+          { "qty": 4, "unit": "cup", "mass_g": 960, "item": "beef broth" },
+          { "qty": 1, "unit": "cup", "mass_g": 237, "item": "water" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "oregano" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "basil" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "thyme" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "paprika" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "black pepper" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "bay leaves" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sear beef.",
+      "Add onion and deglaze with red wine.",
+      "Add everything else to Instant Pot; cook on high pressure 18 min, natural release 10 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Porcupine Meatballs",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 93, "item": "rice" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 40, "item": "onion, diced" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "beef stock" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "Worcestershire sauce" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "garlic powder" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "allspice" },
+          { "qty": 1.25, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "pepper" },
+          { "qty": 1, "unit": "lb", "mass_g": 454, "item": "ground beef" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "panko soaked with milk or butter" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Form balls.",
+      "Freeze.",
+      "Cook with pasta sauce."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Chinese Boiled Chicken",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Chicken",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "whole chicken" }
+        ]
+      },
+      {
+        "group": "Green Onion Sauce",
+        "items": [
+          { "qty": null, "unit": "", "mass_g": null, "item": "ginger" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "green onion" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "oil" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Boil large pot of water.",
+      "Add chicken and simmer for 20 min.",
+      "Turn off heat, put lid on, and let sit 45 min.",
+      "Allow chicken to rest before chopping.",
+      "Heat oil, add ginger, pour over green onion, and add salt."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Yogurt Banana Muffins",
+    "tags": ["baking", "breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1.5, "unit": "cup", "mass_g": 135, "item": "oats" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "yogurt" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "milk" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "brown sugar" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 150, "item": "oat flour" },
+          { "qty": 2, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "nutmeg" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "cinnamon" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 73, "item": "oil" },
+          { "qty": 2, "unit": "", "mass_g": null, "item": "large bananas" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix oats, yogurt, and milk; let sit 10 min.",
+      "Mix dry ingredients.",
+      "Add egg, oil, and mashed bananas to wet ingredients.",
+      "Combine wet and dry; add raisins or nuts as desired.",
+      "Bake at 400°F for 15–20 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Garlic Orzo",
+    "tags": ["instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 3, "unit": "cup", "mass_g": 710, "item": "water" },
+          { "qty": 1.5, "unit": "cup", "mass_g": 270, "item": "orzo" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": 21, "item": "butter (1–2 tbsp)" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt and pepper" },
+          { "qty": 1, "unit": "cup", "mass_g": 100, "item": "Parmesan cheese" },
+          { "qty": 2, "unit": "tbsp", "mass_g": null, "item": "fresh parsley" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Add water, orzo, butter, salt, and pepper to Instant Pot.",
+      "Cook 4 min high pressure, quick release.",
+      "Add cheese and parsley."
+    ],
+    "notes": [
+      "Add mushrooms and veg if desired."
+    ]
+  },
+  {
+    "title": "Exquisite Pizza Sauce",
+    "tags": ["sauce"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "tomato paste" },
+          { "qty": 1, "unit": "can", "mass_g": null, "item": "warm water" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 15, "item": "Parmesan cheese" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "minced garlic" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 42, "item": "honey" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "anchovy paste" },
+          { "qty": 0.75, "unit": "tsp", "mass_g": null, "item": "onion powder" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "oregano" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "marjoram" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "basil" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "black pepper" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "cayenne" },
+          { "qty": 0.125, "unit": "tsp", "mass_g": null, "item": "red pepper flakes" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Everyday Sourdough",
+    "tags": ["baking", "bread"],
+    "yield": "",
+    "source": "Emilie Raffa",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 50, "unit": "g", "mass_g": 50, "item": "starter (active)" },
+          { "qty": 350, "unit": "g", "mass_g": 350, "item": "warm water" },
+          { "qty": 500, "unit": "g", "mass_g": 500, "item": "flour" },
+          { "qty": 9, "unit": "g", "mass_g": 9, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix starter with water.",
+      "Add flour and salt; mix to incorporate flour.",
+      "Rest 30 min.",
+      "Work into a smooth ball (15 sec).",
+      "Rise overnight at room temp until doubled.",
+      "Shape into a ball, rest 10 min, then tighten shape gently.",
+      "Place in proofing bowl with floured cloth seam side up.",
+      "Rest 30 min to 1 hour until puffy, not yet doubled.",
+      "Preheat oven to 450°F, place dough on parchment, score with knife, and place in Dutch oven.",
+      "Bake in Dutch oven for 20 min.",
+      "Remove lid and bake for 30 min.",
+      "Bake directly on rack for 10 min.",
+      "Cool 1 hour before slicing."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sourdough Loaf",
+    "tags": ["baking", "bread"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 3, "unit": "cup", "mass_g": 360, "item": "flour" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 2, "unit": "cup", "mass_g": 480, "item": "starter" },
+          { "qty": 1, "unit": "cup", "mass_g": 237, "item": "water" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Mix flour and salt.",
+      "Combine everything in stand mixer 7–10 min.",
+      "Form into loaf in 9×5 pan.",
+      "Rise until doubled (4–6 hours).",
+      "Bake at 400°F for 30 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Apple Crisp",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 90, "item": "rolled oats" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "flour" },
+          { "qty": 1, "unit": "cup", "mass_g": 200, "item": "brown sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "butter" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 60, "item": "nuts" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "cinnamon" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "salt" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Crispy Chocolate Oatmeal Cookies",
+    "tags": ["baking", "cookies"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Dry",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking soda" }
+        ]
+      },
+      {
+        "group": "Creamed",
+        "items": [
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "brown sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 100, "item": "granulated sugar" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 113, "item": "soft unsalted butter" }
+        ]
+      },
+      {
+        "group": "Wet",
+        "items": [
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "vanilla" }
+        ]
+      },
+      {
+        "group": "Stir",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 90, "item": "oats" },
+          { "qty": 1.25, "unit": "cup", "mass_g": 35, "item": "Rice Krispies" },
+          { "qty": 1, "unit": "cup", "mass_g": 170, "item": "chocolate chips" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine dry ingredients.",
+      "Cream sugars and butter.",
+      "Add wet to creamed, then combine with dry.",
+      "Stir in oats, cereal, and chocolate chips.",
+      "Bake at 375°F for 10–12 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "IP Pho",
+    "tags": ["dinner", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2, "unit": "", "mass_g": null, "item": "medium onions, halved" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "ginger" },
+          { "qty": 1, "unit": "bunch", "mass_g": null, "item": "cilantro" },
+          { "qty": 3, "unit": "", "mass_g": null, "item": "star anise" },
+          { "qty": 1, "unit": "stick", "mass_g": null, "item": "cinnamon" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "cloves" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "fennel seeds" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "coriander seeds" },
+          { "qty": 7, "unit": "", "mass_g": null, "item": "chicken drumsticks (6–8)" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 60, "item": "fish sauce" },
+          { "qty": 2, "unit": "tbsp", "mass_g": null, "item": "rock sugar" },
+          { "qty": 2, "unit": "qt", "mass_g": 1893, "item": "water" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Sear onion and ginger (cut side down 5 min).",
+      "Put everything in Instant Pot; cook on high pressure, then quick release."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Fluffy Pancakes",
+    "tags": ["breakfast"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.75, "unit": "cup", "mass_g": 180, "item": "milk" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 30, "item": "white vinegar" },
+          { "qty": 1, "unit": "cup", "mass_g": 120, "item": "flour" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 25, "item": "sugar" },
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "baking soda" },
+          { "qty": 0.5, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "egg" },
+          { "qty": 2, "unit": "tbsp", "mass_g": 28, "item": "butter, melted" }
+        ]
+      }
+    ],
+    "instructions": [],
+    "notes": []
+  },
+  {
+    "title": "Baked Neen Goh",
+    "tags": ["baking", "dessert"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 0.25, "unit": "cup", "mass_g": 57, "item": "butter, melted" },
+          { "qty": 1, "unit": "bag", "mass_g": 454, "item": "glutinous rice flour" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 67, "item": "granulated sugar" },
+          { "qty": 0.33, "unit": "cup", "mass_g": 67, "item": "brown sugar" },
+          { "qty": 4, "unit": "", "mass_g": null, "item": "eggs" },
+          { "qty": 1.5, "unit": "tsp", "mass_g": null, "item": "baking powder" },
+          { "qty": 2.5, "unit": "cup", "mass_g": 600, "item": "milk" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Bake at 400°F covered with foil with a pan of water below.",
+      "Bake at 375°F for 2 to 2½ hours."
+    ],
+    "notes": [
+      "9×13 pan. Drop small bits of red bean or black sesame paste and pour batter on top. Mixing batter in blender is okay."
+    ]
+  },
+  {
+    "title": "Miso Tofu",
+    "tags": ["dinner"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 1, "unit": "block", "mass_g": null, "item": "firm tofu" },
+          { "qty": 1, "unit": "piece", "mass_g": null, "item": "ginger" },
+          { "qty": 10, "unit": "cm", "mass_g": null, "item": "green onion" },
+          { "qty": 80, "unit": "g", "mass_g": 80, "item": "pork" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 45, "item": "sake" },
+          { "qty": 3, "unit": "tbsp", "mass_g": 38, "item": "sugar" },
+          { "qty": 4, "unit": "tbsp", "mass_g": 68, "item": "miso" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Cut and pan fry tofu until crisp.",
+      "Finely chop and sauté ginger, green onion, and pork.",
+      "Mix the sauce and add to the sauté."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Olive Oil Bread",
+    "tags": ["baking", "bread"],
+    "yield": "",
+    "source": "Artisan Bread in 5 Minutes",
+    "ingredients": [
+      {
+        "group": "",
+        "items": [
+          { "qty": 2.75, "unit": "cup", "mass_g": 650, "item": "warm water" },
+          { "qty": 0.25, "unit": "cup", "mass_g": 55, "item": "olive oil" },
+          { "qty": 1, "unit": "tbsp", "mass_g": 12, "item": "sugar" },
+          { "qty": 1.5, "unit": "tbsp", "mass_g": null, "item": "yeast" },
+          { "qty": 1, "unit": "tbsp", "mass_g": null, "item": "kosher salt" },
+          { "qty": 6.5, "unit": "cup", "mass_g": 780, "item": "flour" },
+          { "qty": null, "unit": "", "mass_g": null, "item": "thyme, rosemary (optional)" }
+        ]
+      }
+    ],
+    "instructions": [
+      "Combine water, sugar, and herbs; wait a few minutes.",
+      "Add yeast and a bit of oil; wait a few minutes.",
+      "Add salt and flour; let rise 2 hours, then punch down dough.",
+      "Put olive oil in pan, spread dough on pan, and let rise 30 min.",
+      "Top with salt and pepper.",
+      "Bake at 350°F for 25–30 min."
+    ],
+    "notes": []
+  },
+  {
+    "title": "IP Clam Chowder",
+    "tags": ["soup", "instant-pot"],
+    "yield": "",
+    "source": "",
+    "ingredients": [
+      {
+        "group": "Sauté",
+        "items": [
+          { "qty": 1, "unit": "cup", "mass_g": 150, "item": "bacon" },
+          { "qty": 1, "unit": "", "mass_g": null, "item": "medium onion" }
+        ]
+      },
+      {
+        "group": "Pot",
+        "items": [
+          { "qty": 1, "unit": "tsp", "mass_g": null, "item": "salt" },
+          { "qty": 0.25, "unit": "tsp", "mass_g": null, "item": "pepper" },
+          { "qty": 0.5, "unit": "cup", "mass_g": 120, "item": "white wine" },
+          { "qty": 2, "unit": "", "mass_g": null, "item
 ]
